@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Week3RemainderOperator/Week3RemainderOperator.csproj" />
+  <Project Path="Week3Switch/Week3Switch.csproj" />
+</Solution>
